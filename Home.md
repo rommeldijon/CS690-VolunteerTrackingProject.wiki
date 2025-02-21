@@ -93,7 +93,7 @@ The volunteer should be able to view upcoming commitments in a list or calendar 
 
 **Non-functional Requirement (NFR):**
 
-* [NFR2.1: Display Upcoming Commitments Within 2 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/17)ments within 2 seconds.
+* [NFR2.1: Display Upcoming Commitments Within 2 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/17)
 
 * [NFR2.2: Securely Store Volunteer Commitments.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/18)
 
