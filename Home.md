@@ -46,29 +46,29 @@ The volunteer should be able to log or schedule his/her volunteer hours, includi
 
 **Functional Requirements (FR):**
 
-* FR1.0: Require Volunteer Sign-In to Access the System.
+*[FR1.0: Require Volunteer Sign-In to Access the System.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/1)
 
-* FR1.1: The system shall allow the volunteer to log a new volunteer activity.
+* [FR1.1: Allow Volunteers to Log a New Volunteer Activity](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
 
-* FR1.2: The system shall allow the volunteer to view & edit scheduled hours before the event.
+* [FR1.2: Allow Volunteers to View & Edit Scheduled Hours Before the Event ](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
-* FR1.3: The system shall allow the volunteer to mark an activity as completed after volunteering.
+* [FR1.3: Allow Volunteers to Mark an Activity as Completed.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4)
 
-* FR1.4: The system shall provide basic scheduling conflict detection (warn about overlaps).
+* [FR1.4: Provide Basic Scheduling Conflict Detection.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
  
-* FR1.5: The system shall provide real-time reminders before a scheduled commitment.
+* [FR1.5: Provide Real-Time Reminders Before a Scheduled Commitment](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/6)
 
-* FR1.6: The system shall allow the volunteer to view past volunteer logs.
+* [FR1.6: Allow Viewing Past Volunteer Logs](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/7)
 
 **Non-Functional Requirements (NFR):**
 
-* NFR1.1: The system shall be mobile-friendly and responsive.
+* [NFR1.1: Ensure the System is Mobile-Friendly and Responsive ](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/8)
 
-* NFR1.2: The system shall allow volunteers to log their hours within 3 seconds.
+* [NFR1.2: Ensure Logging Hours is Processed Within 3 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/9)
 
-* NFR1.3: All volunteer data shall be securely stored and encrypted.
+* [NFR1.3: Securely Store and Encrypt All Volunteer Data ](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/10)
 
-* NFR1.4: Only the volunteer shall be able to edit or delete their logs.
+* [NFR1.4: Restrict Edit/Delete Access to the Volunteer Only ](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/11)
 
 ### UC2: View upcoming commitments.
 
