@@ -46,6 +46,8 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 **Functional Requirements (FR):**
 
+* FR1.0: Volunteer Sign-in to the system.
+
 * FR1.1: Volunteers can log new activities.
 
 * FR1.2: Volunteers can edit activity logs.
