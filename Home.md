@@ -56,7 +56,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.2: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
-    * [Prototype: Upcoming Activities Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype: Upcoming Activities Interface - Edit or Cancel](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
 * [FR1.3: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
 
@@ -85,6 +85,7 @@ Volunteers can see their upcoming activities in a simple list.
 **Functional Requirements (FR):**
 
 * [FR2.1: Display a list of upcoming activities with date, time, and organization name.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/12)
+    * [Prototype: Upcoming Activities Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 * [FR2.2: Highlight scheduling conflicts when two commitments overlap.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/14)
 
     * [Prototype: Upcoming Schedule Conflict Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Schedule-Conflict-Warning)
