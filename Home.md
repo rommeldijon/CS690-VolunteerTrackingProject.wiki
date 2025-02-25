@@ -110,6 +110,8 @@ Volunteers can see a summary of their contributions over time.
 
 * [FR3.1: Allow Volunteers to Generate a Summary Report.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/21)
 
+[Prototype: Generate Summary Report](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
+
 * [FR3.2: Allow Filtering Reports by Date Range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues)
 
 **Non-Functional Requirements(NFR):**
