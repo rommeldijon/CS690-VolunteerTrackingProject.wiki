@@ -48,7 +48,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.0: Volunteer Sign-in to the system.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/1)
 
-             * [Prototype: Log-In Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Log%E2%80%90In-Interface)
+    * [Prototype: Log-in Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Log%E2%80%90In-Interface)
 
 * [FR1.1: Volunteers can log new activities.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
 
