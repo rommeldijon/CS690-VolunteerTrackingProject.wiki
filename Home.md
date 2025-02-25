@@ -29,12 +29,12 @@ Back home, Maria tries to list all the organizations she’s volunteered for rec
 
 ## **Business Requirement:**
 
-BR1: Develop a software solution that enables volunteers to track, manage, and analyze their commitments, time contributions, and impact in an organized and centralized way.
+BR1: Develop a simple and user-friendly software solution that allows volunteers to log, manage, and analyze their volunteer activities in a centralized way.
 
 
 ## **Use Cases (UC):**
 
-### UC1: Log/Schedule volunteer hours.
+### UC1: Log Volunteer Activities.
 
 Priority: HIGH
 
@@ -42,35 +42,27 @@ Actor: Volunteer
 
 Description:
 
-The volunteer should be able to log or schedule his/her volunteer hours, including organization name, date, time, activity type, and expected or actual outcomes. The system will store this information for future reference and reporting.
+Volunteers can log their activities, including date, time, organization, and type of activity.
 
 **Functional Requirements (FR):**
 
-* [FR1.0: Require Volunteer Sign-In to Access the System.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/1)
+* FR1.1: Volunteers can log new activities.
 
-* [FR1.1: Allow Volunteers to Log a New Volunteer Activity.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
+* FR1.2: Volunteers can edit activity logs.
 
-* [FR1.2: Allow Volunteers to View & Edit Scheduled Hours Before the Event.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
+* FR1.3: Past logs can be viewed.
 
-* [FR1.3: Allow Volunteers to Mark an Activity as Completed.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4)
-
-* [FR1.4: Provide Basic Scheduling Conflict Detection.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
- 
-* [FR1.5: Provide Real-Time Reminders Before a Scheduled Commitment.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/6)
-
-* [FR1.6: Allow Viewing Past Volunteer Logs.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/7)
+* FR1.4: Future commitments can be canceled or rescheduled.
 
 **Non-Functional Requirements (NFR):**
 
-* [NFR1.1: Ensure the System is Mobile-Friendly and Responsive.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/8)
+* NFR1.1: Logging and editing activities should process within 3 seconds.
 
-* [NFR1.2: Ensure Logging Hours is Processed Within 3 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/9)
+* NFR1.2: The system should be mobile-friendly and responsive.
 
-* [NFR1.3: Securely Store and Encrypt All Volunteer Data.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/10)
+* NFR1.3: Volunteer activity data must be securely stored and encrypted.
 
-* [NFR1.4: Restrict Edit/Delete Access to the Volunteer Only.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/11)
-
-### UC2: View upcoming commitments.
+### UC2: View Upcoming Activities.
 
 Priority: HIGH
 
@@ -78,30 +70,20 @@ Actor: Volunteer
 
 Description:
 
-The volunteer should be able to view upcoming commitments in a list or calendar format. The system will highlight scheduling conflicts and send reminders before events.
+Volunteers can see their upcoming activities in a simple list.
 
 **Functional Requirements (FR):**
 
-* [FR2.1: Allow Volunteers to View Upcoming Commitments in a Simple List or Calendar Format.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/12)
-* [FR2.2: Display Organization Name, Date, Time, and Activity Type for Each Commitment.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/13)
-
-* [FR2.3: Highlight Scheduling Conflicts When Two Commitments Overlap](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/14)
-
-* [FR2.4: Send Reminders Before a Scheduled Commitment.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/15)
-
-* [FR2.5: Allow Volunteers to Edit or Cancel Future Commitments.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/16)
+* FR2.1: Display a list of upcoming activities with date, time, and organization name.
+* FR2.2: Highlight scheduling conflicts when two commitments overlap.
 
 **Non-functional Requirement (NFR):**
 
-* [NFR2.1: Display Upcoming Commitments Within 2 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/17)
+* NFR2.1: Upcoming activities should load within 2 seconds.
 
-* [NFR2.2: Securely Store Volunteer Commitments.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/18)
+* NFR2.2: The system must be mobile-friendly and accessible on all devices.
 
-* [NFR2.3: Send Automated Reminders Before Events.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/19)
-
-* [NFR2.4: Ensure the System is Mobile-Friendly and Responsive.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/20)
-
-### UC3: Generate volunteer impact reports.
+### UC3: Track Volunteer Impact.
 
 Priority: MEDIUM
 
@@ -109,49 +91,21 @@ Actor: Volunteer
 
 Description:
 
-The volunteer should be able to generate a summary report of activities over a selected period.
+Volunteers can see a summary of their contributions over time.
 
 **Functional Requirements (FR):**
 
-* [FR3.1: Allow Volunteers to Generate a Summary Report.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/21)
+* FR3.1: Display total hours volunteered and the number of activities completed.
 
-* [FR3.2: Allow Filtering Reports by Date Range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/22)
-
-* [FR3.3: Allow Exporting Reports in PDF Format.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/23)
+* FR3.2: Show an impact summary (e.g., "5 food bank shifts completed").
 
 **Non-Functional Requirements(NFR):**
 
-* [NFR3.1: Ensure Reports Generate Within 5 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/24)
+* NFR3.1: Impact summary should generate within 5 seconds.
 
-* [NFR3.2: Securely Store Reports for One Year.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/25)
+* NFR3.2: The system should ensure secure storage of volunteer data.
 
-* [NFR3.3: Notify Volunteers When Their Report is Ready.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/26)
-
-### UC4: Edit/Delete Volunteer Logs
-
-Priority: Medium
-
-Actor: Volunteer
-
-Description:
-
-The volunteer should be able to edit past logs or delete future commitments.
-
-**Functional Requirements (FR):**
-
-* [FR4.1: Allow Volunteers to View and Edit Past Logs.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/27)
-
-* [FR4.2: Allow Volunteers to Delete Future Commitments.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/28)
-
-* [FR4.3: Display Confirmation Before Deleting Any Log.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/29)
-
-* [FR4.4: Provide a History of Edits to Track Changes.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/30)
-
-**Non-Functional Requirements (NFR):**
-
-* [NFR4.1: Ensure All Edits and Deletions Are Tracked.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/31)
-
-### UC5: Export data.
+### UC4: Export Volunteer Data.
 
 Priority: Low
 
@@ -163,13 +117,11 @@ The volunteer should be able to export volunteer logs and reports.
 
 **Functional Requirements (FR):**
 
-* [FR5.1: Allow Volunteers to Export Volunteer Logs in PDF Format.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/32)
-
-* [FR5.2: Allow Exporting Logs Based on a Selected Date Range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/33)
-
+* FR4.1: Volunteers can export logs in PDF format.
+* FR4.2: Allow exporting logs for a selected date range.
 
 **Non-Functional Requirements (NFR):**
 
-* [NFR5.1: Generate Export File Within 5 Seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/34)
+* NFR4.1: Export files should generate within 5 seconds.
+* NFR4.2: Ensure exported files are formatted for easy readability.
 
-* [NFR5.2: Ensure Exported Files Are Formatted for External Applications.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/35)
