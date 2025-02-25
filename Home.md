@@ -64,7 +64,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.4: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
 
-    * [Prototype: Upcoming Activity Prototype](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype: Upcoming Activities Interface - Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
 **Non-Functional Requirements (NFR):**
 
@@ -86,6 +86,8 @@ Volunteers can see their upcoming activities in a simple list.
 
 * [FR2.1: Display a list of upcoming activities with date, time, and organization name.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/12)
 * [FR2.2: Highlight scheduling conflicts when two commitments overlap.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/14)
+
+    * [Prototype: Upcoming Schedule Conflict Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Schedule-Conflict-Warning)
 
 **Non-functional Requirement (NFR):**
 
