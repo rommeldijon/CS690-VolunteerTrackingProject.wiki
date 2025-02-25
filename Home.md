@@ -54,6 +54,8 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.3: Past logs can be viewed.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/7)
 
+* [FR1.4: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
+
 **Non-Functional Requirements (NFR):**
 
 * [NFR1.1: Logging and editing activities should process within 3 seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/9)
