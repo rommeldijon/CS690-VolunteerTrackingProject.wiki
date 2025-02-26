@@ -96,6 +96,8 @@ Volunteers can see their upcoming activities in a simple list.
 
 * [NFR2.2: Send Automated Reminders Before Events.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/19)
 
+    * [Prototype: Activity Reminder Alert](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Activity-Reminder-Alert)
+
 ### UC3: Track Volunteer Impact.
 
 Priority: MEDIUM
