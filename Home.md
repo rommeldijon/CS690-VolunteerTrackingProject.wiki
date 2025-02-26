@@ -56,7 +56,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.2: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
-    * [Prototype: Upcoming Activities Interface - Edit or Cancel](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype: Upcoming Activities Interface - See Edit or Cancel check boxes](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
 * [FR1.3: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
 
@@ -64,7 +64,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.4: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
 
-    * [Prototype: Upcoming Activities Interface - Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype: Upcoming Activities Interface - See Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
 **Non-Functional Requirements (NFR):**
 
@@ -113,7 +113,7 @@ Volunteers can see a summary of their contributions over time.
     * [Prototype: Generate Summary Report](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
 
 * [FR3.2: Allow Filtering Reports by Date Range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues)
-    * [Prototype: Generate Summary Report - Date Range](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
+    * [Prototype: Generate Summary Report - See Date Range Option](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
 
 **Non-Functional Requirements(NFR):**
 
@@ -133,7 +133,9 @@ The volunteer should be able to export volunteer logs and reports.
 **Functional Requirements (FR):**
 
 * [FR4.1: Volunteers can export logs in PDF format.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/32)
-    * [Prototype: Generate Summary Report - PDF](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
+
+    * [Prototype: Generate Summary Report - See PDF checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
+
 * [FR4.2: Allow exporting logs for a selected date range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/33)
 
 **Non-Functional Requirements (NFR):**
