@@ -56,7 +56,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.2: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
-    * [Prototype: Upcoming Activities Interface - See Edit or Cancel check boxes](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype: Upcoming Activities Interface - See Edit or Cancel buttons](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
 * [FR1.3: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
 
