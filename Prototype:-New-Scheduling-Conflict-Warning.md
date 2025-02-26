@@ -1,1 +1,4 @@
-![WarningSchedActivity](https://github.com/user-attachments/assets/1ddbd3fe-5a80-4bc3-9ce6-fccccf4aa451)
+
+![WarningNewSched](https://github.com/user-attachments/assets/693d3e84-aaa7-4d2c-b57e-1c5abd1a9b85)
+
+
