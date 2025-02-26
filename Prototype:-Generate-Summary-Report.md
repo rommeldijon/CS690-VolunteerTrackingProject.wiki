@@ -1,2 +1,3 @@
 
-![ActivitySummaryReport](https://github.com/user-attachments/assets/8e669a97-9b66-4700-bd2b-60d510b2f2da)
+![ActivitySummaryReport](https://github.com/user-attachments/assets/5732a806-4a5b-4bb6-b3ca-7a35022eac30)
+
