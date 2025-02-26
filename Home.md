@@ -119,27 +119,3 @@ Volunteers can see a summary of their contributions over time.
 
 * [NFR3.1: Impact summary should be generated within 5 seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/24)
 * [NFR3.2: The system should ensure secure storage of volunteer data.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/25)
-
-### UC4: Export Volunteer Data.
-
-Priority: Low
-
-Actor: Volunteer
-
-Description:
-
-The volunteer should be able to export volunteer logs and reports.
-
-**Functional Requirements (FR):**
-
-* [FR4.1: Volunteers can export logs in PDF format.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/32)
-
-    * [Prototype: Generate Summary Report - See PDF checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
-
-* [FR4.2: Allow exporting logs for a selected date range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/33)
-
-**Non-Functional Requirements (NFR):**
-
-* [NFR4.1: Export files should be generated within 5 seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/34)
-* [NFR4.2:  Ensure Exported Files Are Formatted for External Application - PDF](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/35)
-
