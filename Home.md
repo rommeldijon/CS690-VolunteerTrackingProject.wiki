@@ -125,3 +125,29 @@ Volunteers can see a summary of their contributions over time.
 
 * [NFR3.1: Impact summary should be generated within 5 seconds.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/24)
 * [NFR3.2: The system should ensure secure storage of volunteer data.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/25)
+
+### UC4: Logging off the system.
+
+Priority: HIGH
+
+Actor: Volunteer
+
+Description:
+
+Volunteers can securely log off the system.
+
+**Functional Requirements (FR):**
+
+* The volunteer shall be able to log off from the system by choosing the "Log off" button.
+
+* The system shall terminate the user session securely upon logging off.
+
+* The system shall redirect the user to the login page after a successful logoff.
+
+**Non-Functional Requirements(NFR):**
+
+* The logoff process shall not take more than 2 seconds.
+
+* The system shall prevent unauthorized access after logoff.
+
+* The user interface shall display a clear confirmation message before logging off.
