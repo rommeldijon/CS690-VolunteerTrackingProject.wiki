@@ -29,7 +29,7 @@ Back home, Maria tries to list all the organizations she’s volunteered for rec
 
 ## **Business Requirement:**
 
-BR1: Develop a simple and user-friendly software solution that allows volunteers to log, manage, and analyze their volunteer activities in a centralized way.
+BR1: Develop a simple and user-friendly software solution that allows volunteers to log, manage, and analyze their volunteer activities in a centralized way to see the impact of their contributions to each organization.
 
 
 ## **Use Cases (UC):**
