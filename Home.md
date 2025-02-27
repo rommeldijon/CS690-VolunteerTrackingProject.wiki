@@ -158,6 +158,8 @@ Volunteers can securely log off the system.
 
 ## **Constraints:**
 
-* .NET Version 8 as the backend framework.
+The constraint for this project is that the system must be developed using:
+
+* .NET (dotnet)Version 8 as the backend framework.
 
 * A console-based user interface for interacting with the system.
