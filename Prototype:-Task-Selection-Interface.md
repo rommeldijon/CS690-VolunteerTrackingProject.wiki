@@ -1,1 +1,1 @@
-![WhatDoYouWannaDo](https://github.com/user-attachments/assets/fc85f6c7-268c-4ad4-9641-3535a822bdd5)
+![WhatDoYouWannaDo](https://github.com/user-attachments/assets/bbe9b701-884f-42b9-9633-749942ed3ada)
