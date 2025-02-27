@@ -50,7 +50,9 @@ Volunteers can log their activities, including date, time, organization, and typ
 
     * [Prototype: Log-in Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Log%E2%80%90In-Interface)
 
-* FR1.1: Volunteer selects a task to perform.
+* [FR1.1: Volunteer selects a task to perform](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/36)
+
+    * [Task Selection Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Task-Selection-Interface)
 
 * [FR1.2: Volunteers can log new activities.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
 
