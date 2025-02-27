@@ -155,3 +155,9 @@ Volunteers can securely log off the system.
 * [NFR4.3: The user interface shall display a clear confirmation message before logging off.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/42)
 
     * [Prototype: Log Off Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Logging-Off-Warning)
+
+## **Constraints:**
+
+* .NET Version 8 as the backend framework.
+
+* A console-based user interface for interacting with the system.
