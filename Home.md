@@ -50,19 +50,21 @@ Volunteers can log their activities, including date, time, organization, and typ
 
     * [Prototype: Log-in Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Log%E2%80%90In-Interface)
 
-* [FR1.1: Volunteers can log new activities.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
+* FR1.1: Volunteer selects a task to perform.
+
+* [FR1.2: Volunteers can log new activities.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
 
     * [Prototype: Schedule New Activity Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Schedule-New-Activity-Interface)
 
-* [FR1.2: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
+* [FR1.3: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
     * [Prototype: Upcoming Activities Interface - See Edit or Cancel buttons](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
-* [FR1.3: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
+* [FR1.4: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
 
     * [Prototype: New-Scheduling-Conflict-Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-New-Scheduling-Conflict-Warning)
 
-* [FR1.4: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
+* [FR1.5: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
 
     * [Prototype: Upcoming Activities Interface - See Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
 
