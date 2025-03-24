@@ -33,6 +33,13 @@
 ![ReminderAlert](https://github.com/user-attachments/assets/72a29373-04c2-4bd9-b766-57a707908cf5)
 
 
+## Generate Volunteer Impact Report Page
+***
+![GenerateVolunteerImpactReport](https://github.com/user-attachments/assets/73d87b67-dd5a-4e01-9284-b6f690400b6d)
 
+
+## Logging Off Warning
+***
+![LoggingOffRUSure](https://github.com/user-attachments/assets/dbcfd5ec-41a2-49b0-a427-56dfe2eaa305)
 
 
