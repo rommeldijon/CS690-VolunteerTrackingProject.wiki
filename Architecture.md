@@ -1,1 +1,1 @@
-![Architecture](https://github.com/user-attachments/assets/0c123d04-830d-4c77-bd8e-a075e402aa3a)
+![Architecture](https://github.com/user-attachments/assets/297d950b-9953-474d-ab8a-7e3095494891)
