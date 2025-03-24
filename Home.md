@@ -48,27 +48,27 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [FR1.0: Volunteer Sign-in to the system.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/1)
 
-    * [Prototype: Log-in Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Log%E2%80%90In-Interface)
+    * [Prototype A: Log-in Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR1.1: Volunteer selects a task to perform](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/36)
 
-    * [Task Selection Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Task-Selection-Interface)
+    * [Prototype B: Task Selection Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR1.2: Volunteers can log new activities.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/2)
 
-    * [Prototype: Schedule New Activity Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Schedule-New-Activity-Interface)
+    * [Prototype C: Schedule New Activity Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR1.3: Volunteers can edit activity logs, including canceling or rescheduling.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/3)
 
-    * [Prototype: Upcoming Activities Interface - See Edit or Cancel buttons](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype D: Upcoming Activities Interface - See Edit or Cancel buttons](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR1.4: Provide Basic Scheduling Conflict Detection](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/5)
 
-    * [Prototype: New-Scheduling-Conflict-Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-New-Scheduling-Conflict-Warning)
+    * [Prototype E: New-Scheduling-Conflict-Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR1.5: Allow Volunteers to Mark an Activity as Completed](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/4) 
 
-    * [Prototype: Upcoming Activities Interface - See Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype F: Upcoming Activities Interface - See Completed Checkbox](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 **Non-Functional Requirements (NFR):**
 
@@ -89,10 +89,9 @@ Volunteers can see their upcoming activities in a simple list.
 **Functional Requirements (FR):**
 
 * [FR2.1: Display a list of upcoming activities with date, time, and organization name.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/12)
-    * [Prototype: Upcoming Activities Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Activities-Interface-Prototype)
+    * [Prototype D: Upcoming Activities Interface](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 * [FR2.2: Highlight scheduling conflicts when two commitments overlap.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/14)
-
-    * [Prototype: Upcoming Schedule Conflict Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Upcoming-Schedule-Conflict-Warning)
+    * [Prototype F: Upcoming Schedule Conflict Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 **Non-functional Requirement (NFR):**
 
@@ -100,7 +99,7 @@ Volunteers can see their upcoming activities in a simple list.
 
 * [NFR2.2: Send Automated Reminders Before Events.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/19)
 
-    * [Prototype: Activity Reminder Alert](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Activity-Reminder-Alert)
+    * [Prototype G: Activity Reminder Alert](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 ### UC3: Track Volunteer Impact.
 
