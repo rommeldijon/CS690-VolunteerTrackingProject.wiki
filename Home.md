@@ -118,7 +118,7 @@ Volunteers can see a summary of their contributions over time.
     * [Prototype: Generate Summary Report](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
 
 * [FR3.2: Allow Filtering Reports by Date Range.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues)
-    * [Prototype: Generate Summary Report - See Date Range Option](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Generate-Summary-Report)
+    * [Prototype H: Generate Summary Report - See Date Range Option](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 **Non-Functional Requirements(NFR):**
 
@@ -139,7 +139,7 @@ Volunteers can securely log off the system.
 
 * [FR4.1: The volunteer shall be able to log off from the system by choosing the "Log off" button.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/37)
 
-    * [Prototype: Task Selection Interface - See Log Off Button](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Task-Selection-Interface)
+    * [Prototype B: Task Selection Interface - See Log Off Button](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 * [FR4.2: The system shall terminate the user session securely upon logging off.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/38)
 
@@ -153,7 +153,7 @@ Volunteers can securely log off the system.
 
 * [NFR4.3: The user interface shall display a clear confirmation message before logging off.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/42)
 
-    * [Prototype: Log Off Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototype:-Logging-Off-Warning)
+    * [Prototype I: Log Off Warning](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
 ## **Constraints:**
 
