@@ -55,5 +55,20 @@ User/Volunteer
    * Snooze
 
 
+## Generate Volunteer Impact Report Page
+***
+* Enter/ Select Date Range
+* Choose Filter by Organization
+* Choose Filter by Activity type
+* Include Milestones
+* Action Choices: 
+   * Generate Report
+   * Cancel
 
 
+## Logging Off Warning
+***
+* Logging off warning will show on screen
+* Asks 'Are you sure?" - Action choices:
+   * Yes
+   * No
