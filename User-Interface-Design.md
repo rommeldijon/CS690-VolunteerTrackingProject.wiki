@@ -1,0 +1,59 @@
+## Log-in page
+***
+User/Volunteer
+* Enter email or username
+* Enter password
+* Click OK
+
+
+## Menu / Task Selection page
+***
+* User/Volunteer chooses a task to perform
+* Tasks Selection:
+  * Log a new activity
+  * View Upcoming Activities
+  * Edit/Cancel an activity
+  * Log-off
+* Click OK
+
+
+## Schedule New Activity Page
+***
+* Enter Organization Name
+* Enter Date
+   * Enter Start Time
+   * Enter End Time
+* Enter Activity type
+* Enter Location
+
+
+## Upcoming Activities Page
+***
+* View upcoming Activities
+* Action choices:
+   * Edit Scheduled Activity
+   * Cancel Scheduled Activity
+   * Check Activity as "Completed"
+* Show/Highlight any conflicting schedule
+* Click OK
+
+
+## New Scheduling Conflict Warning
+***
+* Warning Alert: Shows conflicting schedule
+* Action choices:
+   * Continue Scheduling
+   * Cancel Scheduling
+
+
+
+## Activity Reminder Alert
+***
+* Show Upcoming Commitment
+* Action choices:
+   * Dismiss
+   * Snooze
+
+
+
+
