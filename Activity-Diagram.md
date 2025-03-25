@@ -1,14 +1,14 @@
 ## UC1: Log Volunteer Activities
 
 ***
-![Activity Diagram vpd-UC1](https://github.com/user-attachments/assets/cf952695-40bd-420b-9017-bad07623d088)
+![Activity Diagram vpd-UC1-V2](https://github.com/user-attachments/assets/e2473e49-03e8-4b04-a899-0fe66f2378d7)
 
 
 
 ## UC2: View Upcoming Activities
 
 ***
-![Activity Diagram vpd-UC3](https://github.com/user-attachments/assets/f4bc185d-9061-41b6-87e8-e8595919644a)
+![Activity Diagram vpd-UC2-V2](https://github.com/user-attachments/assets/6d625d26-348a-4796-82d2-0e7f7e0823c3)
 
 
 
@@ -21,4 +21,4 @@
 ## UC4: Logging off the system
 
 ***
-![Activity Diagram vpd-UC4](https://github.com/user-attachments/assets/e5e347dc-bebc-4909-bbdc-78269d69197a)
+![Activity Diagram vpd-UC4-V2](https://github.com/user-attachments/assets/777af552-bf4b-4f78-900f-1fb226531ab6)
