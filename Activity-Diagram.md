@@ -18,7 +18,7 @@
 ![Activity Diagram vpd-UC2](https://github.com/user-attachments/assets/f692c437-d609-4b0a-a4df-d741de8126e4)
 
 
-UC4: Logging off the system
+## UC4: Logging off the system
 
 ***
 ![Activity Diagram vpd-UC4](https://github.com/user-attachments/assets/e5e347dc-bebc-4909-bbdc-78269d69197a)
