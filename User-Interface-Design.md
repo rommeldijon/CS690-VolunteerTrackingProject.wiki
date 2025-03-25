@@ -4,7 +4,7 @@ User/Volunteer
 * Enter email or username
 * Enter password
 * Click OK
-
+* Exit 
 
 ## Menu / Task Selection page
 ***
@@ -16,7 +16,6 @@ User/Volunteer
   * Log-off
 * Click OK
 
-
 ## Schedule New Activity Page
 ***
 * Enter Organization Name
@@ -25,7 +24,7 @@ User/Volunteer
    * Enter End Time
 * Enter Activity type
 * Enter Location
-
+* Exit
 
 ## Upcoming Activities Page
 ***
@@ -36,7 +35,7 @@ User/Volunteer
    * Check Activity as "Completed"
 * Show/Highlight any conflicting schedule
 * Click OK
-
+* Exit
 
 ## New Scheduling Conflict Warning
 ***
