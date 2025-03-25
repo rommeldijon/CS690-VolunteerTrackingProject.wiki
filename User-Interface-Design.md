@@ -13,7 +13,7 @@ User/Volunteer
   * Log a new activity
   * View Upcoming Activities
   * Edit/Cancel an activity
-  * Log-off
+  * Log-off / Exit
 * Click OK
 
 ## Schedule New Activity Page
@@ -63,7 +63,7 @@ User/Volunteer
 * Action Choices: 
    * Generate Report
    * Cancel
-
+* Exit
 
 ## Logging Off Warning
 ***
