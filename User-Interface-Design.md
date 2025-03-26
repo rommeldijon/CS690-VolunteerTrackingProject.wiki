@@ -9,7 +9,7 @@ User/Volunteer
 ## Menu / Task Selection page
 ***
 * User/Volunteer chooses a task to perform
-* Tasks Selection:
+* Selection - Choose:
   * Log a new activity
   * View Upcoming Activities
   * Edit/Cancel an activity
