@@ -11,7 +11,7 @@ Are you a new, returning user, or would you like to exit?
 
 Use the arrow keys and Enter to select your option.
 
-## ** 2. New User Registration**
+## **2. New User Registration**
 
 If you're a new user:
 
