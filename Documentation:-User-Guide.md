@@ -107,4 +107,4 @@ Once logged in, you’ll see the following options:
 
 Ready to get started? Launch the app and enjoy organizing your impact!
 
- [Back to Deployment Guide] (hhttps://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide)
+[Read the User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guide)
