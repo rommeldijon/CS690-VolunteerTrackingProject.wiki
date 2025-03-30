@@ -76,7 +76,7 @@ Volunteers can log their activities, including date, time, organization, and typ
 
 * [NFR1.2: Volunteer activity data must be securely stored and encrypted.](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/issues/10)
 
-### UC2: View Upcoming Activities.
+### UC2: View/Edit Upcoming Activities.
 
 Priority: HIGH
 
