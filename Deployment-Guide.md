@@ -48,4 +48,4 @@ To start fresh, you can delete the following files:
 ## Need Help?
 
 * Reach out via Issues tab on GitHub.
-* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guide) for how to use the app.
+* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide) for how to use the app.
