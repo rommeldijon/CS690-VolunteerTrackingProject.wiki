@@ -5,7 +5,7 @@
 
 
 
-## UC2: View Upcoming Activities
+## UC2: View/Edit Upcoming Activities
 
 ***
 ![UC2_latest](https://github.com/user-attachments/assets/65674762-413f-4c25-bf43-32317b8c009e)
