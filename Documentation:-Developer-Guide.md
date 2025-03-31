@@ -53,7 +53,7 @@ VolunteerTracking/
 
 ├── Validator.cs             # Password and username validation
 
-└── Models/
+├── Models/
 
 │   ├── Volunteer.cs         # Volunteer model with CSV parsing and hashing
 
@@ -65,9 +65,9 @@ VolunteerTracking/
 
 ├── activities.txt           # Stores logged activities
 
-└── completed_activities.txt # Stores completed activity IDs or markers
+├── completed_activities.txt # Stores completed activity IDs or markers
 
-VolunteerTracking.Tests/       # Test project for unit testing
+├── VolunteerTracking.Tests/       # Test project for unit testing
 
 │
 
