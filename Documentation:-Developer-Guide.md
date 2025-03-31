@@ -57,6 +57,11 @@ VolunteerTracking/
 
     └── Activity.cs
 
+
+# 📂 Project Structure
+
+
+
 ### Branching Workflow
 
 To keep things organized, follow this workflow:
