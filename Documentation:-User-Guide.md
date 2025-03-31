@@ -1,3 +1,5 @@
+# User Guide – Volunteer Tracking App
+
 <details> <summary>📋 <strong>Click to Expand the User Guide Page Content</strong></summary>
 
 ## **1. Launching the App**
