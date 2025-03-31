@@ -67,6 +67,17 @@ VolunteerTracking/
 
 └── completed_activities.txt # Stores completed activity IDs or markers
 
+VolunteerTracking.Tests/       # Test project for unit testing
+
+│
+
+├── VolunteerTests.cs
+
+├── ActivityTests.cs
+
+└── UtilsTests.cs
+
+
 ### Branching Workflow
 
 To keep things organized, follow this workflow:
