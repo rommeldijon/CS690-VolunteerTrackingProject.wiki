@@ -53,10 +53,17 @@ VolunteerTracking/
 
 └── Models/
 
-    ├── Volunteer.cs
+│   ├── Volunteer.cs         # Volunteer model with CSV parsing and hashing
 
-    └── Activity.cs
+│   └── Activity.cs          # Activity model with CSV conversion
 
+│
+
+├── volunteers.txt           # Stores registered user data
+
+├── activities.txt           # Stores logged activities
+
+└── completed_activities.txt # Stores completed activity IDs or markers
 
 ### Branching Workflow
 
