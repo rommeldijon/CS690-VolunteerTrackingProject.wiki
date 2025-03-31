@@ -1,6 +1,7 @@
+# Deployment Guide – Volunteer Tracking App
+
 <details> <summary>📋 <strong>Click to Expand the Deployment Page Content</strong></summary>
 
-# Deployment Guide – Volunteer Tracking App
 
 This page describes how to download, run, and use the Volunteer Tracking App.
 
