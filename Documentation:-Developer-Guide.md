@@ -1,4 +1,4 @@
-# Developer Guide – Volunteer Tracking Project
+# Developer Guide – Volunteer Tracking App
 
 <details> <summary>📋 <strong>Click to Expand the Developer Page Content</strong></summary>
 
