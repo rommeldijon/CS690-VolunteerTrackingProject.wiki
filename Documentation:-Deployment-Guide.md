@@ -32,7 +32,7 @@ Option 2: GitHub Codespaces
   * You will see two tabs:
      * `local`
      * `codespaces` - choose this one
-4. Click the plus sign '+' and choose 'Create codespaces on `main`
+4. Click the plus sign '+' to 'Create codespaces on `main`
      * It may take a while for GitHub to spin up a full environment in your browser.
      * You can always refresh and try it again.
 5. Run the App Inside Codespaces
