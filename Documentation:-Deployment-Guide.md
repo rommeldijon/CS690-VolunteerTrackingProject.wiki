@@ -33,11 +33,13 @@ Requirements:
 
       `Extract All...`
 
-4.  Open the folder named `publish` again. 
+4.  A new screen will show, go ahead open the folder named `publish` again. 
 
-5.  Click on VolunteerTracking (Type: `Application`) the
+5.  Click on VolunteerTracking (Type: `Application`) then
 
     wait for the app to show on your screen (it might take a while).
+
+- For some users, there might be 'Warning Protection' message that will show on your screen. You may choose to continue to run the app.
 
 NOTE: The app runs in a console window. Use the arrow keys and follow prompts to interact with the app.
 
