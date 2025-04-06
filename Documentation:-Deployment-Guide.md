@@ -39,7 +39,16 @@ Requirements:
 
     wait for the app to show on your screen (it might take a while).
 
-- For some users, there might be 'Warning Protection' message that will show on your screen. You may choose to continue to run the app.
+- (For some users, there might be 'Warning Protection' message that will show on your screen. You may choose to continue to run the app.)
+
+The "Welcome" Screen will look similar to this:
+
+=== Welcome to the Volunteer Tracking System ===
+Are you new, returning user, or would you like to exit?
+
+>New 
+ Returning
+ Exit
 
 NOTE: The app runs in a console window. Use the arrow keys and follow prompts to interact with the app.
 
