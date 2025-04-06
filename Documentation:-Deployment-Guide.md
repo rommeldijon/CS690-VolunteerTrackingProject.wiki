@@ -5,65 +5,42 @@
 
 This page describes how to download, run, and use the Volunteer Tracking App.
 
----
+Requirements: 
 
-## Requirements
+* A Windows 10 or 11 computer
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
-- Git
-- Git Bash (Windows only)
-- A Code Editor (e.g. Visual Studio Code)
-- OR GitHub Codespaces enabled in your GitHub Account
----
+* .NET is not required (self-contained app)
 
-## Clone the Repository
-Option 1: Open a terminal or Git Bash. (Click here to download [Git Bash)](https://git-scm.com/)
- - Run:
+* Download link from the GitHub [Releases](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases) page
 
-   ```bash
-   git clone https://github.com/rommeldijon/CS690-VolunteerTrackingProject.git
-   cd CS690-VolunteerTrackingProject/VolunteerTrackingProject/VolunteerTracking
+# Step 1: Download the App
 
-Option 2: GitHub Codespaces 
+1. Visit the [Releases](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases) section of the repository.
 
-1. Go to the repository: CS690-VolunteerTrackingProject or open this URL in your browser:  `https://github.com/rommeldijon/CS690-VolunteerTrackingProject`
-2. Click the `<>` Code button
-3. Choose `Codespaces` tab
-  * You will see two tabs:
-     * `local`
-     * `codespaces` - choose this one
-4. Click the plus sign '+' to 'Create codespaces on `main`
-     * It may take a while for GitHub to spin up a full environment in your browser.
-     * You can always refresh and try it again.
-5. Run the App Inside Codespaces
+2. Under the latest release (e.g., v1.0.0), look for the file:
 
-## Run the Application
+`VolunteerTrackingApp_v1.0.0.zip`
 
-Once inside the `VolunteerTracking` directory: 
+3. Click to download the `.zip` file to your computer.
 
-(If not there yet, run `cd VolunteerTrackingProject/VolunteerTracking` to get to the right directory)
+# Step 2: Extract the Files
 
-Run the app by
+1. Locate the .zip file in your Downloads folder.
 
-`dotnet run`
+2. Open the folder named `publish`.
 
-This will compile and launch the console-based volunteer tracking system.
+3. Click on VolunteerTracking (Type: `Application`) then click/choose
 
-You should see the welcome screen in your terminal:
+      `Extract All...`
 
-📅 Welcome to the Volunteer Tracking System
+4.  Open the folder named `publish` again. 
 
-## Notes
+5.  Click on VolunteerTracking (Type: `Application`) the
 
-* The app runs in the terminal/console.
-* Files like `volunteers.txt` and `activities.txt` will be generated automatically in the same directory.
-* Use arrow keys to navigate menus, and press `Enter` to select.
+    wait for the app to show on your screen (it might take a while).
 
-## Resetting Data (Optional)
+NOTE: The app runs in a console window. Use the arrow keys and follow prompts to interact with the app.
 
-To start fresh, you can delete the following files:
-
-`rm volunteers.txt activities.txt completed_activities.txt`
 
 ## Need Help?
 
