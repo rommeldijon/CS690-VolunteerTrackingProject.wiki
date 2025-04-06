@@ -44,6 +44,7 @@ Requirements:
 The "Welcome" Screen will look similar to this:
 
 === Welcome to the Volunteer Tracking System ===
+
 Are you new, returning user, or would you like to exit?
 
 >New 
