@@ -24,7 +24,7 @@ Requirements:
 
 `VolunteerTrackingApp_v1.0.0.zip`
 
-3. Click to download the `.zip` file to your computer.
+3. Click to download the `.zip` file to your computer or click the link below to download the file directly from this page:
 
 [VolunteerTrackingProject_v1.0.0.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/v1.0.0/VolunteerTrackingProject_v1.0.0.zip)
 
