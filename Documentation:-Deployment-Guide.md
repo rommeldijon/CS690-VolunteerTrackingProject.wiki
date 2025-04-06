@@ -11,24 +11,32 @@ This page describes how to download, run, and use the Volunteer Tracking App.
 
 - [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
 - Git
-- Optional: GitHub Codespaces or Visual Studio Code
-
+- Git Bash (Windows only)
+- A Code Editor (e.g. Visual Studio Code)
+- OR GitHub Codespaces enabled in your GitHub Account
 ---
 
 ## Clone the Repository
-
-1. Open a terminal or Git Bash.
-2. Run:
+Option 1: Open a terminal or Git Bash.
+ - Run:
 
    ```bash
    git clone https://github.com/rommeldijon/CS690-VolunteerTrackingProject.git
    cd CS690-VolunteerTrackingProject/VolunteerTrackingProject/VolunteerTracking
 
+Option2: GitHub Codespaces (Recommended)
+
+1. Go to the repository: CS690-VolunteerTrackingProject
+2. Click the `<>` Code button
+3. Choose `Codespaces` tab → `Create codespace on main`
+
 ## Run the Application
 
-You can run the application using the .NET CLI:
+Once inside the `VolunteerTracking` directory: 
 
 `dotnet run`
+
+This will compile and launch the console-based volunteer tracking system.
 
 You should see the welcome screen in your terminal:
 
