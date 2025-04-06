@@ -22,7 +22,7 @@ Requirements:
 
 2. Under the latest release (e.g., v1.0.0), look for the file:
 
-`VolunteerTrackingApp_v1.0.0.zip`
+`VolunteerTrackingProject_v1.0.0.zip`
 
 3. Click to download the `.zip` file to your computer or click the link below to download the file directly from this page:
 
