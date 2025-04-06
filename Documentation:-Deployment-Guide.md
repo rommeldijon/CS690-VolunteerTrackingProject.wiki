@@ -26,6 +26,8 @@ Requirements:
 
 3. Click to download the `.zip` file to your computer.
 
+[VolunteerTrackingProject_v1.0.0.zip](https://github.com/rommeldijon/CS690VolunteerTrackingProject/releases/download/v1.0.0/VolunteerTrackingProject_v1.0.0.zip)
+
 ## Step 2: Extract the Files
 
 1. Locate the .zip file in your Downloads folder.
@@ -84,7 +86,7 @@ Requirements:
 
 2. Find the latest release tagged v1.0.0-macos.
 
-3. Click to download the file:
+3. Click to download the file or click the link below to download the file directly from this page:
 
  [Volunteer.Tracking.App.v1.0.0-osx.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/v1.0.0-macos/Volunteer.Tracking.App.v1.0.0-osx.zip)
 
