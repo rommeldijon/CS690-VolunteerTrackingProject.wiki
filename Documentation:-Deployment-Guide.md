@@ -24,7 +24,7 @@ Option 1: Open a terminal or Git Bash. (Click here to download [Git Bash)](https
    git clone https://github.com/rommeldijon/CS690-VolunteerTrackingProject.git
    cd CS690-VolunteerTrackingProject/VolunteerTrackingProject/VolunteerTracking
 
-Option2: GitHub Codespaces 
+Option 2: GitHub Codespaces 
 
 1. Go to the repository: CS690-VolunteerTrackingProject or open this URL in your browser:  `https://github.com/rommeldijon/CS690-VolunteerTrackingProject`
 2. Click the `<>` Code button
