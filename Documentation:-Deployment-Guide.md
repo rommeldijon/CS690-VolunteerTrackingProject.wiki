@@ -26,7 +26,7 @@ Requirements:
 
 3. Click to download the `.zip` file to your computer.
 
-[VolunteerTrackingProject_v1.0.0.zip](https://github.com/rommeldijon/CS690VolunteerTrackingProject/releases/download/v1.0.0/VolunteerTrackingProject_v1.0.0.zip)
+[VolunteerTrackingProject_v1.0.0.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/v1.0.0/VolunteerTrackingProject_v1.0.0.zip)
 
 ## Step 2: Extract the Files
 
