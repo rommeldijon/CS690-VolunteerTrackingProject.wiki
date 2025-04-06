@@ -26,13 +26,24 @@ Option 1: Open a terminal or Git Bash.
 
 Option2: GitHub Codespaces 
 
-1. Go to the repository: CS690-VolunteerTrackingProject
+1. Go to the repository: CS690-VolunteerTrackingProject or open this URL in your browser:  `https://github.com/rommeldijon/CS690-VolunteerTrackingProject`
 2. Click the `<>` Code button
-3. Choose `Codespaces` tab → `Create codespace on main`
+3. Choose `Codespaces` tab
+  * You will see two tabs:
+     * `local`
+     * `codespaces` - choose this one
+4. Click the plus sign '+' and choose 'Create codespaces on `main`
+     * It may take a while for GitHub to spin up a full environment in your browser.
+     * You can always refresh and try it again.
+5. Run the App Inside Codespaces
 
 ## Run the Application
 
 Once inside the `VolunteerTracking` directory: 
+
+(If not there yet, run `cd VolunteerTrackingProject/VolunteerTracking` to get to the right directory)
+
+Run the app by
 
 `dotnet run`
 
