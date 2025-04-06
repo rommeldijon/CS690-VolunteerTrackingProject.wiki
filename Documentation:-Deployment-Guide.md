@@ -47,8 +47,10 @@ The "Welcome" Screen will look similar to this:
 
 Are you new, returning user, or would you like to exit?
 
->New 
+ New
+ 
  Returning
+
  Exit
 
 NOTE: The app runs in a console window. Use the arrow keys and follow prompts to interact with the app.
