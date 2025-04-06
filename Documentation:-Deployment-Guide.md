@@ -17,7 +17,7 @@ This page describes how to download, run, and use the Volunteer Tracking App.
 ---
 
 ## Clone the Repository
-Option 1: Open a terminal or Git Bash.
+Option 1: Open a terminal or Git Bash. (Click here to download [Git Bash)](https://git-scm.com/)
  - Run:
 
    ```bash
