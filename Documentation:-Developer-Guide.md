@@ -142,8 +142,8 @@ Related Documents
 
 
 
-[Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide)
+[Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Deployment-Guides)
 
 
-[User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide)
+[User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guides)
 
