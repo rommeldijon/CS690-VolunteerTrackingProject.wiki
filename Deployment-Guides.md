@@ -4,7 +4,7 @@ This page links to version-specific setup instructions for different platforms.
 
 # Available Versions
 
-Volunteer Tracking App [v1.0.0 Initial CLI Release](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0))
+Deployment Guide for Volunteer Tracking App [v1.0.0 Initial CLI Release](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0))
 
 * .NET 8 required (install before running)
 
@@ -12,7 +12,7 @@ Volunteer Tracking App [v1.0.0 Initial CLI Release](https://github.com/rommeldij
 
 * Works on Windows, macOS
 
-Volunteer Tracking App [v2.0.0 – Cross-Platform Standalone Executable](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v2.0.0))
+Deployment Guide for Volunteer Tracking App [v2.0.0 – Cross-Platform Standalone Executable](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v2.0.0))
 
 * 🪟 Windows, 🍎 macOS (Intel and Apple Silicon)
 
