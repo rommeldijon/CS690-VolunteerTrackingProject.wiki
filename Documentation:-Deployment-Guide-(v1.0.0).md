@@ -135,4 +135,4 @@ NOTE: The app runs in a console window. Use the arrow keys and follow prompts to
 ## Need Help?
 
 * Reach out via Issues tab on GitHub.
-* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide) for how to use the app.
+* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0)) for how to use the app.
