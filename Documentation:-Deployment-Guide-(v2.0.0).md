@@ -27,6 +27,14 @@ Or run from terminal:
 
 `.\VolunteerTracking.exe`
 
+Wait for the app to show on your screen (it might take a while).
+
+### The screen or terminal will look similar to this: 
+
+![VolunteerApp_InitialScreen](https://github.com/user-attachments/assets/8d6694af-e47a-4d4d-9c94-2ae5b02f6225)
+
+
+
 # macOS Setup (Intel or Apple Silicon)
 
 ## 1. Download
@@ -48,6 +56,11 @@ In Terminal, navigate to the extracted folder:
 ## 3. Run the App
 
 * `./VolunteerTracking`
+Wait for the app to show on your screen (it might take a while).
+
+### The screen or terminal will look similar to this: 
+
+![VolunteerApp_InitialScreen](https://github.com/user-attachments/assets/8d6694af-e47a-4d4d-9c94-2ae5b02f6225)
 
 
 ### macOS may warn you about unsigned binaries. If so:
