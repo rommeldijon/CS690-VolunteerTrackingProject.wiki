@@ -7,7 +7,7 @@ This guide helps you get started, log activities, and manage your volunteer hist
 
    **Description:** Original CLI-based app using .NET runtime
 
-   **Guide:** [User Guide v1.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide)
+   **Guide:** [User Guide v1.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guide-Volunteer-Tracking-App-v1.0.0)
 
 2. **Version:** v2.0.0
 
