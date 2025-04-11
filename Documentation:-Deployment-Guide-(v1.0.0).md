@@ -1,4 +1,4 @@
-# Deployment Guide – Volunteer Tracking App
+# Deployment Guide – Volunteer Tracking App v1.0.0
 
 <details> <summary>📋 <strong>Click to Expand the Deployment Page Content</strong></summary>
 
