@@ -1,7 +1,5 @@
 # Developer Guide – Volunteer Tracking App
 
-<details> <summary>📋 <strong>Click to Expand the Developer Page Content</strong></summary>
-
 Welcome, developer! This guide helps you understand how to set up, contribute to, and extend the Volunteer Tracking System.
 
 ---
