@@ -3,7 +3,7 @@
 ## **1. Launching the App**
 Once the application is running (see the [Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide)), you'll be greeted with:
 
-📅 Welcome to the Volunteer Tracking System
+Welcome to the Volunteer Tracking System
 
 Then, you'll see a prompt:
 
