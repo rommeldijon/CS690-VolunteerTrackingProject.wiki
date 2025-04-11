@@ -7,6 +7,8 @@ This guide is designed to help users install, run, and navigate the app with eas
 
 1. Download `VolunteerTracking-v2.0.0-win.zip` from the [Releases Page](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases)
 
+    Or you can directly download it from this page by clicking this link: [Volunteer Tracking  App v2.0.0 (for windows)](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-win.zip)
+
 2. Extract the .zip file
 
 3. Double-click VolunteerTracking.exe
@@ -17,11 +19,13 @@ This guide is designed to help users install, run, and navigate the app with eas
 
 ### For macOS (Intel or M1/M2)
 
-1. Download either:
+1. Download the right version for you from [Releases Page](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases):
 
-    * VolunteerTracking-v2.0.0-mac.zip (Intel)
+   Or you can directly download your version from this page by clicking the link below:
 
-    * VolunteerTracking-v2.0.0-mac-arm.zip (Apple Silicon)
+    * [VolunteerTracking-v2.0.0-mac.zip (Intel)](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-mac.zip)
+
+    * [VolunteerTracking-v2.0.0-mac-arm.zip (Apple Silicon)](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-mac-arm.zip)
 
 2. Open Terminal and navigate to the folder:
  
