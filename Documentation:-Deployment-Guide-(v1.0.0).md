@@ -1,7 +1,5 @@
 # Deployment Guide – Volunteer Tracking App v1.0.0
 
-<details> <summary>📋 <strong>Click to Expand the Deployment Page Content</strong></summary>
-
 # For Windows (See macOS after Windows Guide below)
 
 This page describes how to download, run, and use the Volunteer Tracking App.
@@ -135,4 +133,4 @@ NOTE: The app runs in a console window. Use the arrow keys and follow prompts to
 ## Need Help?
 
 * Reach out via Issues tab on GitHub.
-* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0)) for how to use the app.
+* Refer to the [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guide-Volunteer-Tracking-App-v1.0.0) for how to use the app.
