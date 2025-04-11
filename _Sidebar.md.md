@@ -1,18 +1,18 @@
-[Home](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki)
+### [Home](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki)
 
-[Activity Diagram](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Activity-Diagram)
+### [Activity Diagram](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Activity-Diagram)
 
-[Architecture](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Architecture)
+### [Architecture](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Architecture)
 
-[Domain Model](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Domain-Model)
+### [Domain Model](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Domain-Model)
 
-[Prototypes](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
+### [Prototypes](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Prototypes)
 
-[User Interface Design](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Interface-Design)
+### [User Interface Design](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Interface-Design)
 
-[Deployment Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Deployment-Guides)
+### [Deployment Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Deployment-Guides)
 
-[User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide)
+### [User Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide)
 
-[Developer Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Developer-Guide)
+### [Developer Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Developer-Guide)
 
