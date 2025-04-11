@@ -7,7 +7,7 @@ This guide is designed to help users install, run, and navigate the app with eas
 
 1. Download `VolunteerTracking-v2.0.0-win.zip` from the [Releases Page](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases)
 
-    Or you can directly download it from this page by clicking this link: [Volunteer Tracking  App v2.0.0 (for windows)](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/v2.0.0/VolunteerTracking-v2.0.0-mac-arm.zip)
+    Or you can directly download it from this page by clicking this link: [Volunteer Tracking  App v2.0.0 (for windows)](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/v2.0.0/VolunteerTracking-v2.0.0-win.zip)
 
 2. Extract the .zip file
 
