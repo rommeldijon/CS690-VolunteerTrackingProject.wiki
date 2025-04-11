@@ -1,7 +1,7 @@
 # User Guide – Volunteer Tracking App
 
 ## **1. Launching the App**
-Once the application is running (see the [Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide)), you'll be greeted with:
+Once the application is running (see the [Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0))), you'll be greeted with:
 
 Welcome to the Volunteer Tracking System
 
@@ -109,4 +109,4 @@ Once logged in, you’ll see the following options:
 
 Ready to get started? Launch the app and enjoy organizing your impact!
 
-[Read the Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide)
+[Read the Deployment Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v1.0.0))
