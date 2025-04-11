@@ -1,16 +1,27 @@
-# Windows Setup (win-x64)
+Welcome to the v2.0.0 release of the Volunteer Tracking System! This guide explains how to set up and run the app on Windows and macOS(Intel and Apple Silicon) without requiring .NET runtime installations.
 
-## 1. Download
+# System Requirements
 
-Download and extract:
+<html>
+<body>
+<!--StartFragment-->
+Platform    |    Architecture    |    File
 
-`VolunteerTracking-v2.0.0-win.zip`
+Windows     |       x64          | `VolunteerTracking-v2.0.0-win.zip`
 
-## 2. Run
+macOS       |     Intel (x64)    | `VolunteerTracking-v2.0.0-mac.zip`
 
-Double-click on:
+macOS       |     M1/M2 (ARM)    | `VolunteerTracking-v2.0.0-mac-arm.zip`
 
-`VolunteerTracking.exe`
+## 1. Download and extract:
+
+Get the file: `VolunteerTracking-v2.0.0-win.zip`
+
+Extract it to any folder.
+
+## 2. Run the App
+
+Double-click on `VolunteerTracking.exe`, 
 
 Or run from terminal:
 
@@ -20,7 +31,7 @@ Or run from terminal:
 
 ## 1. Download
 
-* Download and extract either:
+* Download the Correct Zip`:
 
 * `VolunteerTracking-v2.0.0-mac.zip (Intel/x64)`
 
