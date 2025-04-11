@@ -13,7 +13,7 @@ This guide helps you get started, log activities, and manage your volunteer hist
 
    **Description:** Fully testable,cross-platform executable (Windows/macOS)
 
-    **Guide:**
+    **Guide:** [User Guide v2.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Volunteer-Tracking-App-%E2%80%93-User-Guide-(v2.0.0))
 
 Not sure which version to use?
 
