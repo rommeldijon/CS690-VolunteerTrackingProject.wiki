@@ -15,11 +15,16 @@ macOS       |     Intel (x64)    | `VolunteerTracking-v2.0.0-mac.zip`
 
 macOS       |     M1/M2 (ARM)    | `VolunteerTracking-v2.0.0-mac-arm.zip`
 
+# Windows Setup (See macOS after Windows Guide Below)
+
 ## 1. Download and extract:
 
-Get the file: `VolunteerTracking-v2.0.0-win.zip`
+* Visit the [Releases](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases) section of the repository.
 
-Extract it to any folder.
+* Get the file: `VolunteerTracking-v2.0.0-win.zip` or click the link to download the file directly from this page:
+[VolunteerTracking-v2.0.0-win.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-win.zip)
+
+* Extract it to any folder.
 
 ## 2. Run the App
 
@@ -41,11 +46,13 @@ Wait for the app to show on your screen (it might take a while).
 
 ## 1. Download
 
+* Visit the [Releases](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases) section of the repository.
+
 * Download the Correct Zip`:
 
-* `VolunteerTracking-v2.0.0-mac.zip (Intel/x64)`
+  * `VolunteerTracking-v2.0.0-mac.zip (Intel/x64)` or download it from this page by clicking this link: [VolunteerTracking-v2.0.0-mac.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-mac.zip)
 
-* `VolunteerTracking-v2.0.0-mac-arm.zip (Apple M1/M2)`
+  * `VolunteerTracking-v2.0.0-mac-arm.zip (Apple M1/M2)` or download it from this page by clicking this link: [VolunteerTracking-v2.0.0-mac-arm.zip](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/releases/download/untagged-cade4690e31ab2c03613/VolunteerTracking-v2.0.0-mac-arm.zip)
 
 ## 2. Make the File Executable
 
