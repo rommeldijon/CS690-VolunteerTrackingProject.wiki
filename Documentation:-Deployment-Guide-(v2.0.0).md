@@ -1,4 +1,4 @@
-Deployment Guide - Volunteer Tracking App - v2.0.0
+# Deployment Guide - Volunteer Tracking App - v2.0.0
 
 Welcome to the v2.0.0 release of the Volunteer Tracking System! This guide explains how to set up and run the app on Windows and macOS(Intel and Apple Silicon) without requiring .NET runtime installations.
 
