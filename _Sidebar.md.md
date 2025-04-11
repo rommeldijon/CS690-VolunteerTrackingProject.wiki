@@ -12,7 +12,7 @@
 
 ### [Deployment Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Deployment-Guides)
 
-### [User Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-User-Guide)
+### [User Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guides)
 
 ### [Developer Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Developer-Guide)
 
