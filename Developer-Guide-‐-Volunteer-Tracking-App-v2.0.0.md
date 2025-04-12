@@ -5,6 +5,7 @@ Welcome, developer! This guide will help you understand the internal structure o
 ## Project Structure
 
 VolunteerTrackingProject/
+
 ├── VolunteerTracking/            # Main application
 
 │   ├── ActivityLogger.cs     
