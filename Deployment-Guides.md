@@ -14,7 +14,7 @@ Deployment Guide for Volunteer Tracking App [v1.0.0](https://github.com/rommeldi
 
 Deployment Guide for Volunteer Tracking App [v2.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Deployment-Guide-(v2.0.0)) – Cross-Platform Standalone Executable.
 
-* 🪟 Windows, 🍎 macOS (Intel and Apple Silicon)
+* Windows, macOS (Intel and Apple Silicon)
 
 * No .NET installation required
 
