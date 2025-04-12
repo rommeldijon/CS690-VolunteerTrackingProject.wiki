@@ -17,7 +17,7 @@ Use the version that matches the codebase you are working with.
 
 * Good for understanding the origin of the project
 
-## Developer Guide v2.0.0
+## [Developer Guide v2.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Developer-Guide-%E2%80%90-Volunteer-Tracking-App-v2.0.0)
 
 * Fully testable architecture with IPromptService abstraction
 
