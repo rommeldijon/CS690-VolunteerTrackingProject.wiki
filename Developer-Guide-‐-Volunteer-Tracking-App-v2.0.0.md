@@ -8,31 +8,31 @@ VolunteerTrackingProject/
 
 ├── VolunteerTracking/            # Main application
 
-│   ├── ActivityLogger.cs     
+│   ├── ActivityLogger.cs         # Handles logging new volunteer activities
     
-│   ├── ActivityManager.cs
+│   ├── ActivityManager.cs        # Lets users edit or cancel existing activities
 
-│   ├── ActivityViewer.cs
+│   ├── ActivityViewer.cs         # Displays upcoming activities and detects conflicts
 
-│   ├── ActivityEditor.cs
+│   ├── ActivityEditor.cs        # Centralized edit logic for individual activity fields
 
-│   ├── Authentication.cs
+│   ├── Authentication.cs        # Contains login and password reset logic
 
-│   ├── MainMenu.cs
+│   ├── MainMenu.cs              # Displays the post-login main menu options
 
-│   ├── MainMenuHandler.cs
+│   ├── MainMenuHandler.cs       # Routes main menu selections to their respective handlers
 
-│   ├── MenuHandler.cs
+│   ├── MenuHandler.cs           # Controls the main menu flow for new/returning users
 
-│   ├── Program.cs
+│   ├── Program.cs               # Entry point and main loop (delegates logic to partial classes)
 
-│   ├── Registration.cs
+│   ├── Registration.cs          # Handles new user registration flow
 
-│   ├── ReportGenerator.cs
+│   ├── ReportGenerator.cs       # Generates filtered volunteer impact reports
 
-│   ├── Utils.cs
+│   ├── Utils.cs                 # Input validation, time formatting, AM/PM selection
 
-│   ├── Validator.cs
+│   ├── Validator.cs             # Password and username format validation
 
 │   ├── IPromptService.cs         # Mockable input interface
 
@@ -40,9 +40,9 @@ VolunteerTrackingProject/
 
 │   ├── Models/
 
-│      ├── Volunteer.cs
+│      ├── Volunteer.cs          # for user records
 
-│      └── Activity.cs
+│      └── Activity.cs           # for volunteer activity entries
 
 │
 
@@ -56,21 +56,21 @@ VolunteerTrackingProject/
 
 ├── VolunteerTracking.Tests/      # xUnit test project
 
-│   ├── ActivityEditorTests.cs
+│   ├── ActivityEditorTests.cs    # Tests for editing individual fields and validation
 
-│   ├── ActivityTests.cs
+│   ├── ActivityTests.cs          # Tests `Activity.FromCsv()` and `ToString()` parsing/formatting
 
-│   ├── AuthenticationTests.cs
+│   ├── AuthenticationTests.cs    # Tests password reset flow and hashing
 
-│   ├── MenuHandlerTests.cs
+│   ├── MenuHandlerTests.cs       # Simulates login, registration, and reset logic using mocks
 
-│   ├── UnitTest1.cs
+│   ├── UnitTest1.cs             # (Optional/placeholder) You can remove or repurpose this
 
-│   ├── UtilsTests.cs
+│   ├── UtilsTests.cs            # Tests time normalization, date/time parsing, and user input handling
 
-│   ├── ValidatorTests.cs
+│   ├── ValidatorTests.cs        # Tests username/password validation logic
 
-│   └── VolunteerTests.cs
+│   └── VolunteerTests.cs        # Tests user data handling and password hashing
 
 ## Key Features in v2.0.0
 
