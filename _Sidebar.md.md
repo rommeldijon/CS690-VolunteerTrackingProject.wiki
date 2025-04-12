@@ -14,5 +14,5 @@
 
 ### [User Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guides)
 
-### [Developer Guide](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Documentation:-Developer-Guide)
+### [Developer Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Developer-Guides)
 
