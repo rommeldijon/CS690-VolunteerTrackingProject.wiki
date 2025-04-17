@@ -29,7 +29,7 @@ Not sure which version to use?
 
 * Use v3.0.0 if you want to experience the full, final version with improved UI, validation, and logging
 
-**Common Features**
+**Common Features (All Versions)**
 
 Regardless of the version, the Volunteer Tracking App supports:
 
