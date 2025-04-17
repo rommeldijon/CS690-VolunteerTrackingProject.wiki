@@ -33,6 +33,24 @@ Use the version that matches the codebase you are working with.
 
 * Ideal reference for future development and contributions
 
+## [Developer Guide v3.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Developer-Guide-v3.0.0)
+
+* Final release with fully modular structure and refined UX
+
+* Centralized screen transitions using `ClearWithHeader()`
+
+* 100% test coverage across 8 key components using xUnit
+
+* Improved error handling (e.g., malformed CSV detection)
+
+* Testable design using `IPromptService` abstraction
+
+* Self-contained native builds for Windows and macOS (x64 & ARM)
+
+* Conflict-aware activity scheduling with intelligent time checks
+
+* Perfect reference for beginner-friendly .NET architecture
+
 ## Related Links
 
 [Deployment Guides](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Deployment-Guides)
