@@ -15,12 +15,19 @@ This guide helps you get started, log activities, and manage your volunteer hist
 
     **Guide:** [User Guide v2.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/Volunteer-Tracking-App-%E2%80%93-User-Guide-(v2.0.0))
 
+3. **Version:** v3.0.0
+   **Description:** Final release with Spectre.Console UI, improved UX, and full unit testing
+
+  **Guide:** [User Guide v3.0.0](https://github.com/rommeldijon/CS690-VolunteerTrackingProject/wiki/User-Guide-v3.0.0)
+
+
 Not sure which version to use?
 
 * Use v1.0.0 if you want to run from source and have .NET installed
 
 * Use v2.0.0 if you want a downloadable .exe or native macOS binary (no installation required)
 
+* Use v3.0.0 if you want to experience the full, final version with improved UI, validation, and logging
 
 **Common Features**
 
@@ -38,14 +45,17 @@ Regardless of the version, the Volunteer Tracking App supports:
 
 * Local file-based storage (no internet needed)
 
+* Terminal-based interface
 
 **Data Storage**
 
 All versions store your data in simple .txt files:
 
-* volunteers.txt
+* `volunteers.txt`
 
-* activities.txt
+* `activities.txt`
 
-These are created in the app’s working directory.
+* `completed_activities.txt`
+
+
 
