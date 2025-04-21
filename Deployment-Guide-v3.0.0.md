@@ -52,6 +52,10 @@ Platform | File
 
 (**Note:** If Windows Defender SmartScreen blocks the app, click More info > Run anyway.)
 
+The UI will look similar to this:
+
+![VolunteerApp_InitialScreen](https://github.com/user-attachments/assets/2a7f3e4a-c7b1-4c75-8034-84f8d64bc681)
+
 **macOS Instructions**
 
 macOS may block unsigned apps. Follow steps below to allow execution.
@@ -87,6 +91,10 @@ If you see `"VolunteerTracking" cannot be opened because the developer cannot be
 2. Click "Allow Anyway".
 
 3. Re-run the app from Terminal with `./VolunteerTracking`.
+
+The UI will look similar to this:
+
+![VolunteerApp_InitialScreen](https://github.com/user-attachments/assets/b7a7efc4-a19b-43d1-97fb-844429bd1a41)
 
 **App Data Location**
 
